@@ -11,11 +11,15 @@
   button:hover { background: #2c3343; }
   button[aria-current] { background: #3a4a6b; color: #fff; font-weight: 600; }
   button:focus-visible { outline: 2px solid #8ab4ff; outline-offset: -2px; }
+  #notices { position: fixed; inset: 0 0 auto 120px; height: 40px; display: flex; }
+  #notices:empty::before { content: "Chưa có thông báo mới"; padding: 10px 12px; color: #aab2c5; }
+  #notices button { flex: 0 1 auto; min-width: 0; padding: 0 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   #reload { margin-top: auto; }
 </style>
 </head>
 <body>
 <nav aria-label="Ứng dụng nhắn tin"><button id="reload">Tải lại</button></nav>
+<div id="notices" role="status" aria-label="Thông báo chung"></div>
 <script src="sidebar.js"></script>
 </body>
 </html>
