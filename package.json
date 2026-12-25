@@ -1,0 +1,15 @@
+{
+  "name": "gop-tin-nhan",
+  "version": "0.1.0",
+  "description": "Gộp nhiều ứng dụng nhắn tin vào một cửa sổ",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "private": true,
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}

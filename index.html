@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'">
+<title>Gộp tin nhắn</title>
+<style>
+  body { margin: 0; background: #1f2430; font: 14px "Segoe UI", sans-serif; }
+  nav { width: 120px; height: 100vh; display: flex; flex-direction: column; overflow-y: auto; }
+  button { padding: 14px 12px; border: 0; background: none; color: #dfe3ec; font: inherit; text-align: left; cursor: pointer; }
+  button:hover { background: #2c3343; }
+  button[aria-current] { background: #3a4a6b; color: #fff; font-weight: 600; }
+  button:focus-visible { outline: 2px solid #8ab4ff; outline-offset: -2px; }
+  #reload { margin-top: auto; }
+</style>
+</head>
+<body>
+<nav aria-label="Ứng dụng nhắn tin"><button id="reload">Tải lại</button></nav>
+<script src="sidebar.js"></script>
+</body>
+</html>
